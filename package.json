@@ -1,0 +1,20 @@
+{
+    "name": "steam-hardcoded-shit-changer",
+    "version": "1.0.0",
+    "description": "CHANGE THE NAME BRO",
+    "main": "./src/frontend/index.tsx",
+    "type": "module",
+    "scripts": {
+        "build": "millennium-ttc --build prod",
+        "dev": "millennium-ttc --build dev"
+    },
+    "dependencies": {
+        "@steambrew/client": "^5.8.4",
+        "@steambrew/ttc": "^3.3.7"
+    },
+    "devDependencies": {
+        "@biomejs/biome": "^2.5.1",
+        "@types/react": "^19.2.7",
+        "@types/react-dom": "^19.2.3"
+    }
+}

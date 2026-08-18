@@ -1,0 +1,14 @@
+{
+	"compilerOptions": {
+		"experimentalDecorators": true,
+		"jsx": "react-jsx",
+		"moduleResolution": "node",
+		"paths": {
+			"@/*": ["./src/frontend/*"]
+		},
+		"resolveJsonModule": true,
+		"strictNullChecks": false,
+		"target": "esnext"
+	},
+	"include": ["./src", "./steam_types"]
+}

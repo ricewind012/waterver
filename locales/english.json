@@ -1,0 +1,17 @@
+{
+	"HardcodedShitChanger_Buttons_TestNotification": "Test 30 seconds notification",
+
+	"HardcodedShitChanger_Field_notification_ePosition": "Position",
+	"HardcodedShitChanger_Field_notification_ePosition_BottomLeft": "Bottom Left",
+	"HardcodedShitChanger_Field_notification_ePosition_BottomRight": "Bottom Right",
+	"HardcodedShitChanger_Field_notification_ePosition_TopLeft": "Top Left",
+	"HardcodedShitChanger_Field_notification_ePosition_TopRight": "Top Right",
+	"HardcodedShitChanger_Field_notification_nHorizontalInset": "Horizontal inset",
+	"HardcodedShitChanger_Field_notification_nVerticalInset": "Vertical inset",
+
+	"HardcodedShitChanger_Notification_Body": "I am now on the %1$s!",
+
+	"HardcodedShitChanger_Section_Actions": "Actions",
+	"HardcodedShitChanger_Section_Verified": "Verified",
+	"HardcodedShitChanger_Subsection_Notifications": "Notifications"
+}

@@ -1,0 +1,11 @@
+{
+	"$schema": "https://raw.githubusercontent.com/SteamClientHomebrew/Millennium/main/src/system/plugin-schema.json",
+	"name": "steam-hardcoded-shit-changer",
+	"common_name": "Hardcoded Shit Changer (obviously temp name)",
+	"description": "CHANGE THE NAME BRO",
+	"include": ["./locales"],
+	"version": "1.0.0",
+	"backend": "src/backend",
+	"backendType": "lua",
+	"frontend": "src/frontend"
+}
